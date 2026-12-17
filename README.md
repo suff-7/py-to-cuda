@@ -84,7 +84,7 @@ The hand kernel moves about as much data in the whole run as `torch.jit.script` 
 - At 500 steps per call, `torch.compile` launches about one fused kernel per 9 steps and keeps the GPU 86-90% busy, so launch overhead is mostly gone. The remaining 1.3x is mostly the work itself: the compiled code still writes `x` and `v` to GPU memory between kernels, while the hand kernel keeps them in registers for all 2,000 steps.
 - At 20 steps per call, the CUDA-graph version also pays for cloning the outputs on each of the 100 calls, which likely explains why it lost to default mode there.
 
-## Part 2: can an open code model write this kernel? (`stage2/`)
+## Part 2: can an open code model write this kernel? (`Stage_2/`)
 
 ### Setup
 - **Model:** Qwen2.5-Coder-7B-Instruct, 4-bit (nf4), on the same Colab T4. Sampling: temperature 0.7, top-p 0.8, top-k 20, max 2,048 new tokens. 40 attempts per prompt, fixed seeds.
@@ -155,7 +155,7 @@ Free Google Colab works: Runtime > Change runtime type > T4 GPU.
 python py_to_cuda_v3.py
 ```
 
-The first run compiles the CUDA extension and the `torch.compile` versions (about 15 minutes cold, under 2 minutes with a warm cache). Part 2's steps, including saving to Google Drive between chunks, are in `stage2/COLAB_STEPS.md`.
+The first run compiles the CUDA extension and the `torch.compile` versions (about 15 minutes cold, under 2 minutes with a warm cache). Part 2's scripts are in `Stage_2/`: `stage2_generate.py` samples the kernels, `stage2_evaluate.py` compiles, checks and times them, `stage2_dtcheck.py` runs the double-precision check, and `stage2_bundle.py` collects results. Each script's header shows its usage. Every attempt's kernel, model response, log and result is in `Stage_2/attempts/<prompt>/<NNN>/`, the prompts are in `Stage_2/prompts/`, and `Stage_2/summary.md` summarises the final (sig) run.
 
 ## Next steps
 1. Other models and a second, different kernel, to see whether the interface failures generalise.
