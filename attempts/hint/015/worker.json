@@ -1,0 +1,5 @@
+{
+  "stage": "compile_failed",
+  "error": "RuntimeError: Error building extension 's2_hint_015_a1da86ba'",
+  "compile_seconds": 40.0
+}

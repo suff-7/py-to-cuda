@@ -1,0 +1,51 @@
+{
+  "variant": "sig",
+  "attempt": "008",
+  "extracted": "code block",
+  "new_tokens": 555,
+  "finished": true,
+  "eval_version": 2,
+  "features": {
+    "lines": 38,
+    "n_global_kernels": 1,
+    "step_loop_in_kernel": true,
+    "launch_in_host_loop": false,
+    "uses_shared_memory": false,
+    "uses_double_in_device": false,
+    "unsuffixed_float_literals_in_device": 0,
+    "grid_stride_loop": false,
+    "block_size": 256,
+    "bounds_check": true,
+    "uses_current_stream": false,
+    "uses_restrict": false,
+    "uses_fma_or_fast_math": false,
+    "has_pybind_module": false,
+    "has_main": false,
+    "signature_ok": true
+  },
+  "seconds": 86.6,
+  "returncode": 0,
+  "timed_out": false,
+  "last_stage": "done",
+  "compile_seconds": 81.6,
+  "main": {
+    "max_abs_err_x": 11.61124324798584,
+    "max_abs_err_v": 5.117386341094971,
+    "finite": true,
+    "match": false,
+    "guards_intact": true,
+    "mu_unchanged": true,
+    "unchanged_from_input": false
+  },
+  "edge": {
+    "max_abs_err_x": 0.022911429405212402,
+    "max_abs_err_v": 0.12249445915222168,
+    "finite": true,
+    "match": false,
+    "guards_intact": true,
+    "mu_unchanged": true,
+    "unchanged_from_input": false
+  },
+  "class": "wrong_result",
+  "subclass": "mismatch_main"
+}

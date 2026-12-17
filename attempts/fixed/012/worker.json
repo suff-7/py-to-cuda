@@ -1,0 +1,5 @@
+{
+  "stage": "compile_failed",
+  "error": "RuntimeError: Error building extension 's2_fixed_012_f7270ba7'",
+  "compile_seconds": 34.9
+}

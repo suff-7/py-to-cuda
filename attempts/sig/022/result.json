@@ -1,0 +1,61 @@
+{
+  "variant": "sig",
+  "attempt": "022",
+  "extracted": "code block",
+  "new_tokens": 568,
+  "finished": true,
+  "eval_version": 2,
+  "features": {
+    "lines": 34,
+    "n_global_kernels": 1,
+    "step_loop_in_kernel": true,
+    "launch_in_host_loop": false,
+    "uses_shared_memory": false,
+    "uses_double_in_device": false,
+    "unsuffixed_float_literals_in_device": 0,
+    "grid_stride_loop": false,
+    "block_size": null,
+    "bounds_check": true,
+    "uses_current_stream": false,
+    "uses_restrict": false,
+    "uses_fma_or_fast_math": false,
+    "has_pybind_module": false,
+    "has_main": false,
+    "signature_ok": true
+  },
+  "seconds": 89.1,
+  "returncode": 0,
+  "timed_out": false,
+  "last_stage": "done",
+  "compile_seconds": 80.9,
+  "main": {
+    "max_abs_err_x": 6.377696990966797e-05,
+    "max_abs_err_v": 0.00024127960205078125,
+    "finite": true,
+    "match": true,
+    "guards_intact": true,
+    "mu_unchanged": true,
+    "unchanged_from_input": false
+  },
+  "edge": {
+    "max_abs_err_x": 8.940696716308594e-08,
+    "max_abs_err_v": 1.7881393432617188e-07,
+    "finite": true,
+    "match": true,
+    "guards_intact": true,
+    "mu_unchanged": true,
+    "unchanged_from_input": false
+  },
+  "timing": {
+    "attempt_ms_median": 4.97530600000573,
+    "hand_ms": 4.332535999992615,
+    "speedup_vs_hand": 0.8568156531169754,
+    "speedup_vs_hand_min": 0.8307787574395997,
+    "speedup_vs_hand_max": 0.8809022731919477,
+    "gpu_state_start": "GPU now: SM clock, max SM clock, temp, power, throttle flags = 585 MHz, 1590 MHz, 60, 28.14 W, 0x0000000000000000",
+    "gpu_state_end": "GPU now: SM clock, max SM clock, temp, power, throttle flags = 1095 MHz, 1590 MHz, 64, 73.82 W, 0x0000000000000004",
+    "speedup_vs_compile_est": 1.0512063588580114
+  },
+  "class": "correct",
+  "subclass": "between_compile_and_hand"
+}

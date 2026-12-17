@@ -1,0 +1,33 @@
+{
+  "stage": "done",
+  "compile_seconds": 99.7,
+  "main": {
+    "max_abs_err_x": 5.5670738220214844e-05,
+    "max_abs_err_v": 0.00017833709716796875,
+    "finite": true,
+    "match": true,
+    "guards_intact": true,
+    "mu_unchanged": true,
+    "unchanged_from_input": false
+  },
+  "edge": {
+    "max_abs_err_x": 5.960464477539063e-08,
+    "max_abs_err_v": 1.1920928955078125e-07,
+    "finite": true,
+    "match": true,
+    "guards_intact": true,
+    "mu_unchanged": true,
+    "unchanged_from_input": false
+  },
+  "checks_passed": true,
+  "timing": {
+    "attempt_ms_median": 96.11535499971069,
+    "hand_ms": 2.7643249995890073,
+    "speedup_vs_hand": 0.02887488964490418,
+    "speedup_vs_hand_min": 0.027919802281134276,
+    "speedup_vs_hand_max": 0.029387758113041767,
+    "gpu_state_start": "GPU now: SM clock, max SM clock, temp, power, throttle flags = 1170 MHz, 1590 MHz, 50, 29.41 W, 0x0000000000000000",
+    "gpu_state_end": "GPU now: SM clock, max SM clock, temp, power, throttle flags = 1590 MHz, 1590 MHz, 54, 48.95 W, 0x0000000000000000",
+    "speedup_vs_compile_est": 0.034710503927945016
+  }
+}

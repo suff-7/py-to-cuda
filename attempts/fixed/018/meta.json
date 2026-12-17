@@ -1,0 +1,33 @@
+{
+  "variant": "fixed",
+  "index": 18,
+  "model": "Qwen/Qwen2.5-Coder-7B-Instruct",
+  "four_bit": true,
+  "sampling": {
+    "do_sample": true,
+    "temperature": 0.7,
+    "top_p": 0.8,
+    "top_k": 20,
+    "repetition_penalty": 1.05
+  },
+  "max_new_tokens": 2048,
+  "batch_seed": 201250,
+  "batch_indices": [
+    16,
+    17,
+    18,
+    19
+  ],
+  "prompt_tokens": 825,
+  "new_tokens": 578,
+  "finished": true,
+  "batch_seconds": 60.74,
+  "versions": {
+    "python": "3.13.18",
+    "torch": "2.14.1+cu130",
+    "transformers": "5.24.1",
+    "bitsandbytes": "0.51.0",
+    "accelerate": "1.16.0"
+  },
+  "created": "2026-12-12T15:05:32Z"
+}

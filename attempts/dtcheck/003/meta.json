@@ -1,0 +1,6 @@
+{
+  "variant": "dtcheck",
+  "index": 3,
+  "note": "base/026 with 0.5 -> 0.5f in the kernel",
+  "finished": true
+}

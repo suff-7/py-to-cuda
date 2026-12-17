@@ -1,0 +1,6 @@
+{
+  "variant": "dtcheck",
+  "index": 1,
+  "note": "base/000 with double dt -> float dt in the kernel",
+  "finished": true
+}

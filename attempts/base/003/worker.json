@@ -1,0 +1,23 @@
+{
+  "stage": "done",
+  "compile_seconds": 98.9,
+  "main": {
+    "max_abs_err_x": 0.0937652587890625,
+    "max_abs_err_v": 0.3407316207885742,
+    "finite": true,
+    "match": false,
+    "guards_intact": true,
+    "mu_unchanged": true,
+    "unchanged_from_input": false
+  },
+  "edge": {
+    "max_abs_err_x": 0.0001790747046470642,
+    "max_abs_err_v": 1.6808509826660156e-05,
+    "finite": true,
+    "match": true,
+    "guards_intact": true,
+    "mu_unchanged": true,
+    "unchanged_from_input": false
+  },
+  "checks_passed": false
+}

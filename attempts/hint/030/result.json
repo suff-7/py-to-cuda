@@ -1,0 +1,33 @@
+{
+  "variant": "hint",
+  "attempt": "030",
+  "extracted": "code block",
+  "new_tokens": 488,
+  "finished": true,
+  "eval_version": 2,
+  "features": {
+    "lines": 40,
+    "n_global_kernels": 0,
+    "step_loop_in_kernel": false,
+    "launch_in_host_loop": false,
+    "uses_shared_memory": false,
+    "uses_double_in_device": false,
+    "unsuffixed_float_literals_in_device": 0,
+    "grid_stride_loop": false,
+    "block_size": null,
+    "bounds_check": false,
+    "uses_current_stream": false,
+    "uses_restrict": false,
+    "uses_fma_or_fast_math": false,
+    "has_pybind_module": false,
+    "has_main": false,
+    "signature_ok": true
+  },
+  "seconds": 99.6,
+  "returncode": -11,
+  "timed_out": false,
+  "last_stage": "test_main",
+  "compile_seconds": 95.3,
+  "class": "crash",
+  "subclass": "SIGSEGV_during_test_main"
+}
